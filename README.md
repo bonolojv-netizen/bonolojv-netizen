@@ -1,4 +1,4 @@
-# Hi, I'm Bonolo 👋
+# Hi, I'm Jade 👋
 
 Data Analyst specializing in **Commercial & Customer Analytics**, transitioning from a background in web development.
 
@@ -14,5 +14,5 @@ I work across Python, SQL, and Power BI to turn raw data into decisions — with
 ---
 
 📄 [Download my CV](https://github.com/bonolojv-netizen/bonolojv-netizen/blob/main/Bonolo%20Modikoane%20Data%20Analytics%20-%20commercial%20and%20customer%20analytics.pdf.pdf)
-💼 [LinkedIn](https://www.linkedin.com/in/bonolo-modikoane-13a3992b5/)
-📧 bonolojv@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/jade-sinclaire-01157b44a/)
+📧 rosabella.jade@gmail.com
